@@ -1,0 +1,12 @@
+# Secrets
+token.txt
+.env
+
+# Database file (created automatically by the API)
+*.db
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
